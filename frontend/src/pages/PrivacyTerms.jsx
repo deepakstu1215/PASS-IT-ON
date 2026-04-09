@@ -8,7 +8,7 @@ function PrivacyTerms() {
 
             <section className="mb-6">
                 <p className="text-base leading-7">
-                    This privacy policy sets out how <strong>Hitesh Sharma</strong> uses and protects any information
+                    This privacy policy sets out how <strong>Deepak Sharma</strong> uses and protects any information
                     that you give when you visit this website or agree to purchase from us. We are committed to ensuring
                     that your privacy is protected. Any information you provide will only be used in accordance with
                     this privacy statement.
@@ -74,11 +74,11 @@ function PrivacyTerms() {
                     contact us as soon as possible:
                 </p>
                 <ul className="mt-2 space-y-1 text-base">
-                    <li><strong>Phone:</strong> 7705074250</li>
+                    <li><strong>Phone:</strong> 8929339868</li>
                     <li>
                         <strong>Email:</strong>{" "}
-                        <a href="mailto:hiteshsharma1175@gmail.com" className="text-blue-600 underline">
-                            hiteshsharma1175@gmail.com
+                        <a href="mailto:deepakstu1215@gmail.com" className="text-blue-600 underline">
+                            deepakstu1215@gmail.com
                         </a>
                     </li>
                 </ul>

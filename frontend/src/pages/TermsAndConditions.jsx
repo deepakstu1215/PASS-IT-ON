@@ -81,8 +81,8 @@ const TermsAndConditions = () => {
                 <h2 className="text-xl font-semibold mt-6">10. Contact</h2>
                 <p>
                     For questions or concerns, contact us at:{" "}
-                    <a href="mailto:hiteshsharma1175@gmail.com" className="text-blue-600 underline">
-                        hiteshsharma1175@gmail.com
+                    <a href="mailto:deepakstu1215@gmail.com" className="text-blue-600 underline">
+                        deepakstu1215@gmail.com
                     </a>
                 </p>
             </div>

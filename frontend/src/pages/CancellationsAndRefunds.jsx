@@ -33,10 +33,10 @@ function CancellationsAndRefunds() {
                 For platform-related issues or support, you may contact:
                 <br />
                 <a
-                    href="mailto:hiteshsharma1175@gmail.com"
+                    href="mailto:deepakstu1215@gmail.com"
                     className="text-blue-600 underline"
                 >
-                    hiteshsharma1175@gmail.com
+                    deepakstu1215@gmail.com
                 </a>
             </p>
         </div>

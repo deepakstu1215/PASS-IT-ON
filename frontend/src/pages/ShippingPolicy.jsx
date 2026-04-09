@@ -16,10 +16,10 @@ function ShippingPolicy() {
             <p className="text-base text-gray-800 leading-relaxed mt-4">
                 For any platform-related help, you can contact:
                 <br />
-                <strong>Phone:</strong> 7705074250 <br />
+                <strong>Phone:</strong> 8929339868 <br />
                 <strong>Email:</strong>{" "}
-                <a href="mailto:hiteshsharma1175@gmail.com" className="text-blue-600 underline">
-                    hiteshsharma1175@gmail.com
+                <a href="mailto:deepakstu1215@gmail.com" className="text-blue-600 underline">
+                    deepakstu1215@gmail.com
                 </a>
             </p>
         </div>

@@ -246,11 +246,11 @@ This project is licensed under the MIT License.
 
 👤 Author
 
-Hitesh Sharma
+Deepak Sharma
 
-GitHub: https://github.com/HITESHSHARMA1175
+GitHub: https://github.com/deepakstu1215
 
-LinkedIn: https://www.linkedin.com/in/hiteshsharma01
+LinkedIn: https://www.linkedin.com/in/deepaksharma004700/
 
 
 ---

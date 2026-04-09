@@ -5,11 +5,11 @@ function ContactUs() {
             <p className="text-lg text-gray-800 text-center leading-relaxed">
                 You may contact the Pass It On support team using the information below:
                 <br/><br/>
-                <strong>Phone:</strong> 7705074250
+                <strong>Phone:</strong> 8929339868
                 <br/>
                 <strong>Email:</strong>{" "}
-                <a href="mailto:hiteshsharma1175@gmail.com" className="text-blue-600 underline">
-                    hiteshsharma1175@gmail.com
+                <a href="mailto:deepakstu1215@gmail.com" className="text-blue-600 underline">
+                    deepakstu1215@gmail.com
                 </a>
             </p>
         </div>

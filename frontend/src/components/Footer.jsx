@@ -36,7 +36,7 @@ const Footer = () => {
                     <h5 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">About</h5>
                     <ul className="space-y-1 sm:space-y-2 text-sm sm:text-base">
                         <li>
-                            <a href="https://github.com/HITESHSHARMA1175" target="_blank" rel="noopener noreferrer"
+                            <a href="https://github.com/deepakstu1215" target="_blank" rel="noopener noreferrer"
                                className="hover:underline hover:text-green-600 transition-colors">Team</a>
                         </li>
                         <li>
@@ -62,10 +62,10 @@ const Footer = () => {
                 <div className="col-span-1 mt-6 md:mt-0">
                     <h5 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Help</h5>
                     <ul className="space-y-1 sm:space-y-2 text-sm sm:text-base">
-                        <li><a href="mailto:hiteshsharma1175@gmail.com"
+                        <li><a href="mailto:deepakstu1215@gmail.com"
                                className="hover:underline hover:text-green-600 transition-colors">Contact Developers</a>
                         </li>
-                        <li><a href="mailto:hiteshsharma1175@gmail.com"
+                        <li><a href="mailto:deepakstu1215@gmail.com"
                                className="hover:underline hover:text-green-600 transition-colors">Help Center</a></li>
                         <li><Link to="/contact-us" className="hover:underline hover:text-green-600 transition-colors">Contact
                             Us</Link></li>
@@ -76,16 +76,16 @@ const Footer = () => {
                 <div className="col-span-1 mt-6 md:mt-0">
                     <h5 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Stay Connected</h5>
                     <div className="flex space-x-4">
-                        <a href="https://github.com/HITESHSHARMA1175" target="_blank" rel="noopener noreferrer" title="GitHub">
+                        <a href="https://github.com/deepakstu1215" target="_blank" rel="noopener noreferrer" title="GitHub">
                             <Github
                                 className="w-5 h-5 sm:w-6 sm:h-6 hover:text-green-600 transition-transform hover:scale-110"/>
                         </a>
-                        <a href="https://www.linkedin.com/in/hiteshsharma01/" target="_blank"
+                        <a href="https://www.linkedin.com/in/deepaksharma004700/" target="_blank"
                            rel="noopener noreferrer" title="LinkedIn">
                             <Linkedin
                                 className="w-5 h-5 sm:w-6 sm:h-6 hover:text-green-600 transition-transform hover:scale-110"/>
                         </a>
-                        <a href="mailto:hiteshsharma1175@gmail.com" title="Email">
+                        <a href="mailto:deepakstu1215@gmail.com" title="Email">
                             <Mail
                                 className="w-5 h-5 sm:w-6 sm:h-6 hover:text-green-600 transition-transform hover:scale-110"/>
                         </a>
